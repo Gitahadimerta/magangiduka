@@ -94,7 +94,7 @@ function App() {
             </div>
             <div className="org-units">
               <div className="org-unit"><h3>Kepala Subbagian Perundang-Undangan</h3><p className="org-name">I Dewa Ayu Karimah, S.H., M.H.</p><div className="org-report"><strong>Membawahi</strong><span>Kelompok Jabatan Fungsional Ahli Pertama</span></div></div>
-              <div className="org-unit"><h3>Kepala Subbagian Dokumentasi dan Informasi</h3><p className="org-name">Nama belum dicantumkan</p><div className="org-report"><strong>Membawahi</strong><span>Kelompok Jabatan Pelaksana</span></div></div>
+              <div className="org-unit"><h3>Kepala Subbagian Dokumentasi dan Informasi</h3><p className="org-name">A.a Istri Agung Sita Pratiwin</p><div className="org-report"><strong>Membawahi</strong><span>Kelompok Jabatan Pelaksana</span></div></div>
               <div className="org-unit"><h3>Kepala Subbagian Bantuan Hukum</h3><p className="org-name">Ni Made Lidia Lestari Karunia Dewi, S.H., M.H.</p><div className="org-report"><strong>Membawahi</strong><span>Kelompok Jabatan Pelaksana</span></div></div>
               <div className="org-unit"><h3>Kelompok Jabatan Fungsional Ahli Muda</h3><div className="org-report"><strong>Perancang Peraturan Perundang-undangan Ahli Muda</strong><span>Yogawara Bunu Graha Putra, S.H., M.H.</span></div><div className="org-report"><strong>Penyuluh Hukum Ahli Muda</strong><span>I Putu Suastika, S.H.</span></div></div>
             </div>
